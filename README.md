@@ -12,11 +12,18 @@ flowchart LR
 
 ## Features TODO
 
-- [ ] SCTP termination
+- [ ] SCTP termination:
+  - [ ] Uses `free5GC/sctp`
 - [ ] NGAP message ASN1 parsing and handling
-- [ ] ZMQ Message bus to gNB/simulator
-- [ ] Support for multiplexing multiple gNBs
-- [ ] Uses `free5GC/sctp` and `free5GC/ngap` rather than hand-rolling these.
+  - [ ] Uses `free5GC/ngap`
+  - [ ] High-level event struct for each NGAP procedure
+- [ ] ZMQ Message bus to gNB/simulator:
+  - [ ] ZMQ DEALER socket for the server
+  - [ ] MessagePack decoding/encoding of events
+- [ ] Support for multiplexing multiple gNBs:
+  - [ ] gNB ID registry
+  - [ ] SCTP association pool
+  - [ ] ZMQ envelope with gNB ID
 
 ## Project Structure
 
